@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+	<file source-language="en" datatype="plaintext" original="messages" product-name="barrierefreiheitserklaerung">
+		<body>
+			<trans-unit id="link" resname="link">
+				<source>Accessibility</source>
+			</trans-unit>
+			<trans-unit id="geltung" resname="geltung">
+				<source>This statement applies to the website %1$s and the service offered there by %2$s.</source>
+			</trans-unit>
+			<trans-unit id="recht_de" resname="recht_de">
+				<source>It provides the information required by section 14 of the German Accessibility Strengthening Act (BFSG) in conjunction with Annex 3 BFSG.</source>
+			</trans-unit>
+			<trans-unit id="recht_at" resname="recht_at">
+				<source>It provides the information on the conformity of the service required by the Austrian Accessibility Act (BaFG).</source>
+			</trans-unit>
+			<trans-unit id="leistung" resname="leistung">
+				<source>Description of the service</source>
+			</trans-unit>
+			<trans-unit id="umsetzung" resname="umsetzung">
+				<source>How we meet the accessibility requirements</source>
+			</trans-unit>
+			<trans-unit id="umsetzung_standard" resname="umsetzung_standard">
+				<source>We follow the European standard EN 301 549 and the Web Content Accessibility Guidelines (WCAG) 2.1 at conformance level AA. Our aim is that the website can be used with a keyboard and common assistive technologies and can be enlarged in the browser.</source>
+			</trans-unit>
+			<trans-unit id="stand" resname="stand">
+				<source>Conformance status</source>
+			</trans-unit>
+			<trans-unit id="stand_teil" resname="stand_teil">
+				<source>This website partially meets the requirements.</source>
+			</trans-unit>
+			<trans-unit id="stand_voll" resname="stand_voll">
+				<source>This website fully meets the requirements.</source>
+			</trans-unit>
+			<trans-unit id="stand_nicht" resname="stand_nicht">
+				<source>This website does not meet the requirements.</source>
+			</trans-unit>
+			<trans-unit id="barrieren" resname="barrieren">
+				<source>Content that is not accessible</source>
+			</trans-unit>
+			<trans-unit id="kontakt" resname="kontakt">
+				<source>Feedback and contact</source>
+			</trans-unit>
+			<trans-unit id="kontakt_text" resname="kontakt_text">
+				<source>Have you noticed a barrier? Please contact us:</source>
+			</trans-unit>
+			<trans-unit id="email" resname="email">
+				<source>Email</source>
+			</trans-unit>
+			<trans-unit id="telefon" resname="telefon">
+				<source>Phone</source>
+			</trans-unit>
+			<trans-unit id="behoerde" resname="behoerde">
+				<source>Market surveillance authority</source>
+			</trans-unit>
+			<trans-unit id="behoerde_de" resname="behoerde_de">
+				<source>Marktüberwachungsstelle der Länder für die Barrierefreiheit von Produkten und Dienstleistungen (MLBF), Carl-Miller-Straße 6, 39112 Magdeburg, Germany, www.mlbf-barrierefrei.de</source>
+			</trans-unit>
+			<trans-unit id="behoerde_at" resname="behoerde_at">
+				<source>Sozialministeriumservice, Landesstelle Oberösterreich, Abteilung OÖ6 – Marktüberwachung digitale Barrierefreiheit, Gruberstraße 63, 4021 Linz, Austria, marktueberwachung-bafg@sozialministeriumservice.gv.at</source>
+			</trans-unit>
+			<trans-unit id="datum" resname="datum">
+				<source>Last updated</source>
+			</trans-unit>
+			<trans-unit id="datum_format" resname="datum_format">
+				<source>Y-m-d</source>
+			</trans-unit>
+			<trans-unit id="hinweis" resname="hinweis">
+				<source>Based on the free template by BFSG-Radar</source>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

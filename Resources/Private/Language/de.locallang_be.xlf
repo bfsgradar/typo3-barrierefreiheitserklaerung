@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+	<file source-language="en" target-language="de" datatype="plaintext" original="messages" product-name="barrierefreiheitserklaerung">
+		<body>
+			<trans-unit id="element" resname="element">
+				<source>Accessibility statement (BFSG)</source>
+				<target>Barrierefreiheitserklärung (BFSG)</target>
+			</trans-unit>
+			<trans-unit id="element_beschreibung" resname="element_beschreibung">
+				<source>Statement for businesses under section 14 BFSG (Germany) or the BaFG (Austria)</source>
+				<target>Erklärung für Unternehmen nach § 14 BFSG oder BaFG (Österreich)</target>
+			</trans-unit>
+			<trans-unit id="angaben" resname="angaben">
+				<source>Statement details</source>
+				<target>Angaben zur Erklärung</target>
+			</trans-unit>
+			<trans-unit id="land" resname="land">
+				<source>Legal basis</source>
+				<target>Rechtsgrundlage</target>
+			</trans-unit>
+			<trans-unit id="land_de" resname="land_de">
+				<source>Germany: BFSG (authority: MLBF)</source>
+				<target>Deutschland: BFSG (Behörde: MLBF)</target>
+			</trans-unit>
+			<trans-unit id="land_at" resname="land_at">
+				<source>Austria: BaFG (authority: Sozialministeriumservice)</source>
+				<target>Österreich: BaFG (Behörde: Sozialministeriumservice)</target>
+			</trans-unit>
+			<trans-unit id="website" resname="website">
+				<source>Website</source>
+				<target>Website</target>
+			</trans-unit>
+			<trans-unit id="website_h" resname="website_h">
+				<source>For example www.example.org</source>
+				<target>Zum Beispiel www.ihre-firma.de</target>
+			</trans-unit>
+			<trans-unit id="unternehmen" resname="unternehmen">
+				<source>Company</source>
+				<target>Unternehmen</target>
+			</trans-unit>
+			<trans-unit id="anschrift" resname="anschrift">
+				<source>Postal address</source>
+				<target>Anschrift</target>
+			</trans-unit>
+			<trans-unit id="email" resname="email">
+				<source>Email address for feedback on barriers</source>
+				<target>E-Mail für Rückmeldungen zu Barrieren</target>
+			</trans-unit>
+			<trans-unit id="telefon" resname="telefon">
+				<source>Phone (optional)</source>
+				<target>Telefon (optional)</target>
+			</trans-unit>
+			<trans-unit id="leistung" resname="leistung">
+				<source>Description of the service</source>
+				<target>Beschreibung der Dienstleistung</target>
+			</trans-unit>
+			<trans-unit id="leistung_h" resname="leistung_h">
+				<source>In plain language: what you offer, how customers order or book, how they pay and receive it.</source>
+				<target>In einfacher Sprache: was Sie anbieten, wie bestellt oder gebucht, bezahlt und geliefert wird.</target>
+			</trans-unit>
+			<trans-unit id="umsetzung" resname="umsetzung">
+				<source>How you meet the requirements (optional)</source>
+				<target>Wie Sie die Anforderungen erfüllen (optional)</target>
+			</trans-unit>
+			<trans-unit id="umsetzung_h" resname="umsetzung_h">
+				<source>If empty, the statement says that you follow EN 301 549 and WCAG 2.1 AA. Only leave it empty if that is true.</source>
+				<target>Leer: Die Erklärung nennt als Maßstab EN 301 549 und WCAG 2.1 AA. Lassen Sie das Feld nur leer, wenn das stimmt.</target>
+			</trans-unit>
+			<trans-unit id="stand" resname="stand">
+				<source>Conformance status</source>
+				<target>Stand der Vereinbarkeit</target>
+			</trans-unit>
+			<trans-unit id="stand_h" resname="stand_h">
+				<source>Choose “fully” only after a complete automated and manual test. If barriers are listed below, the statement says “partially” instead of “fully”.</source>
+				<target>„Vollständig“ nur nach einer kompletten Prüfung, automatisch und von Hand. Stehen unten Barrieren, erscheint statt „vollständig“ immer „teilweise“.</target>
+			</trans-unit>
+			<trans-unit id="stand_teil" resname="stand_teil">
+				<source>partially met</source>
+				<target>teilweise vereinbar</target>
+			</trans-unit>
+			<trans-unit id="stand_voll" resname="stand_voll">
+				<source>fully met</source>
+				<target>vollständig vereinbar</target>
+			</trans-unit>
+			<trans-unit id="stand_nicht" resname="stand_nicht">
+				<source>not met</source>
+				<target>nicht vereinbar</target>
+			</trans-unit>
+			<trans-unit id="barrieren" resname="barrieren">
+				<source>Known barriers, one per line</source>
+				<target>Bekannte Barrieren, eine pro Zeile</target>
+			</trans-unit>
+			<trans-unit id="barrieren_h" resname="barrieren_h">
+				<source>Describe them so that visitors understand them, ideally with a date for the fix. A free automated check at bfsgradar.de finds some of them.</source>
+				<target>Verständlich beschreiben, am besten mit Termin für die Behebung. Einen Teil davon findet der kostenlose automatische Check auf bfsgradar.de.</target>
+			</trans-unit>
+			<trans-unit id="datum" resname="datum">
+				<source>Date of the statement</source>
+				<target>Stand der Erklärung (Datum)</target>
+			</trans-unit>
+			<trans-unit id="hinweis" resname="hinweis">
+				<source>Show a small link to BFSG-Radar below the statement (voluntary)</source>
+				<target>Kleinen Link zu BFSG-Radar unter der Erklärung zeigen (freiwillig)</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

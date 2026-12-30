@@ -1,0 +1,29 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:layout name="Default" />
+<f:section name="Main">
+<f:variable name="l">LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang.xlf:</f:variable>
+<f:if condition="{erklaerung}">
+<f:asset.css identifier="barrierefreiheitserklaerung" href="EXT:barrierefreiheitserklaerung/Resources/Public/erklaerung.css" />
+<div class="barrierefreiheitserklaerung">
+	<p><f:translate key="{l}geltung" arguments="{0: erklaerung.website, 1: erklaerung.unternehmen}" /> <f:translate key="{l}recht_{erklaerung.land}" /></p>
+	<h{stufe}><f:translate key="{l}leistung" /></h{stufe}>
+	<p><f:format.nl2br>{erklaerung.leistung}</f:format.nl2br></p>
+	<h{stufe}><f:translate key="{l}umsetzung" /></h{stufe}>
+	<p><f:if condition="{erklaerung.umsetzung}"><f:then><f:format.nl2br>{erklaerung.umsetzung}</f:format.nl2br></f:then><f:else><f:translate key="{l}umsetzung_standard" /></f:else></f:if></p>
+	<h{stufe}><f:translate key="{l}stand" /></h{stufe}>
+	<p><f:translate key="{l}stand_{erklaerung.stand}" /></p>
+	<f:if condition="{erklaerung.barrieren}">
+	<h{stufe}><f:translate key="{l}barrieren" /></h{stufe}>
+	<ul><f:for each="{erklaerung.barrieren}" as="barriere"><li>{barriere}</li></f:for></ul>
+	</f:if>
+	<h{stufe}><f:translate key="{l}kontakt" /></h{stufe}>
+	<p><f:translate key="{l}kontakt_text" /></p>
+	<p>{erklaerung.unternehmen}<br />{erklaerung.anschrift}<br /><f:translate key="{l}email" />: <a href="mailto:{erklaerung.email}">{erklaerung.email}</a><f:if condition="{erklaerung.telefon}"><br /><f:translate key="{l}telefon" />: {erklaerung.telefon}</f:if></p>
+	<h{stufe}><f:translate key="{l}behoerde" /></h{stufe}>
+	<p><f:translate key="{l}behoerde_{erklaerung.land}" /></p>
+	<f:if condition="{erklaerung.datum}"><p><f:translate key="{l}datum" />: <f:format.date format="{f:translate(key: '{l}datum_format')}">@{erklaerung.datum}</f:format.date></p></f:if>
+	<f:if condition="{erklaerung.hinweis}"><p><a href="https://bfsgradar.de/tools/barrierefreiheitserklaerung-generator"><f:translate key="{l}hinweis" /></a></p></f:if>
+</div>
+</f:if>
+</f:section>
+</html>

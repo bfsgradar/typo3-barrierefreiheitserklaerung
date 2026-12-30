@@ -1,0 +1,15 @@
+tt_content.barrierefreiheitserklaerung =< lib.contentElement
+tt_content.barrierefreiheitserklaerung {
+  templateName = Erklaerung
+  templateRootPaths.50 = EXT:barrierefreiheitserklaerung/Resources/Private/Templates/
+  dataProcessing.50 = Bfsgradar\Barrierefreiheitserklaerung\ErklaerungProcessor
+}
+
+# Footer-Link, in Fluid: <f:cObject typoscriptObjectPath="lib.erklaerungslink" />
+lib.erklaerungslink = TEXT
+lib.erklaerungslink {
+  data = LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang.xlf:link
+  htmlSpecialChars = 1
+  typolink.parameter = {$barrierefreiheitserklaerung.seite}
+  if.isTrue = {$barrierefreiheitserklaerung.seite}
+}

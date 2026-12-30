@@ -1,0 +1,11 @@
+categories:
+  barrierefreiheitserklaerung:
+    label: 'Barrierefreiheitserklärung'
+
+settings:
+  barrierefreiheitserklaerung.seite:
+    category: barrierefreiheitserklaerung
+    label: 'Seite mit der Erklärung (UID)'
+    description: 'Ziel des Footer-Links lib.erklaerungslink'
+    type: int
+    default: 0

@@ -1,0 +1,43 @@
+{
+    "name": "bfsgradar/typo3-barrierefreiheitserklaerung",
+    "description": "Barrierefreiheitserklärung nach § 14 BFSG für TYPO3: Inhaltselement mit den Angaben nach Anlage 3 BFSG (auch BaFG, Österreich) und Footer-Link. German accessibility statement for businesses (European Accessibility Act).",
+    "type": "typo3-cms-extension",
+    "license": "GPL-2.0-or-later",
+    "keywords": [
+        "typo3",
+        "barrierefreiheitserklärung",
+        "barrierefreiheit",
+        "bfsg",
+        "bafg",
+        "accessibility statement",
+        "european accessibility act",
+        "wcag"
+    ],
+    "homepage": "https://bfsgradar.de/tools/barrierefreiheitserklaerung-generator?utm_source=typo3#typo3",
+    "authors": [
+        {
+            "name": "BFSG-Radar",
+            "homepage": "https://bfsgradar.de"
+        }
+    ],
+    "support": {
+        "docs": "https://bfsgradar.de/tools/barrierefreiheitserklaerung-generator?utm_source=typo3#typo3",
+        "issues": "https://github.com/bfsgradar/typo3-barrierefreiheitserklaerung/issues"
+    },
+    "require": {
+        "php": ">=8.2",
+        "typo3/cms-core": "^13.4 || ^14.3",
+        "typo3/cms-frontend": "^13.4 || ^14.3",
+        "typo3/cms-fluid-styled-content": "^13.4 || ^14.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "Bfsgradar\\Barrierefreiheitserklaerung\\": "Classes/"
+        }
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "barrierefreiheitserklaerung"
+        }
+    }
+}

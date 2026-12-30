@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<T3DataStructure>
+	<sheets>
+		<sDEF>
+			<ROOT>
+				<type>array</type>
+				<el>
+				<land>
+					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:land</label>
+					<config><type>select</type><renderType>selectSingle</renderType><default>de</default><items type="array"><numIndex index="0" type="array"><label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:land_de</label><value>de</value></numIndex><numIndex index="1" type="array"><label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:land_at</label><value>at</value></numIndex></items></config>
+				</land>
+				<website>
+					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:website</label>
+					<description>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:website_h</description>
+					<config><type>input</type><size>50</size><max>255</max><eval>trim</eval><required>1</required></config>
+				</website>
+				<unternehmen>
+					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:unternehmen</label>
+					<config><type>input</type><size>50</size><max>255</max><eval>trim</eval><required>1</required></config>
+				</unternehmen>
+				<anschrift>
+					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:anschrift</label>
+					<config><type>input</type><size>50</size><max>255</max><eval>trim</eval><required>1</required></config>
+				</anschrift>
+				<email>
+					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:email</label>
+					<config><type>email</type><required>1</required></config>
+				</email>
+				<telefon>
+					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:telefon</label>
+					<config><type>input</type><size>50</size><max>255</max><eval>trim</eval></config>
+				</telefon>
+				<leistung>
+					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:leistung</label>
+					<description>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:leistung_h</description>
+					<config><type>text</type><cols>50</cols><rows>5</rows><required>1</required></config>
+				</leistung>
+				<umsetzung>
+					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:umsetzung</label>
+					<description>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:umsetzung_h</description>
+					<config><type>text</type><cols>50</cols><rows>5</rows></config>
+				</umsetzung>
+				<stand>
+					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:stand</label>
+					<description>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:stand_h</description>
+					<config><type>select</type><renderType>selectSingle</renderType><default>teil</default><items type="array"><numIndex index="0" type="array"><label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:stand_teil</label><value>teil</value></numIndex><numIndex index="1" type="array"><label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:stand_voll</label><value>voll</value></numIndex><numIndex index="2" type="array"><label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:stand_nicht</label><value>nicht</value></numIndex></items></config>
+				</stand>
+				<barrieren>
+					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:barrieren</label>
+					<description>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:barrieren_h</description>
+					<config><type>text</type><cols>50</cols><rows>5</rows></config>
+				</barrieren>
+				<datum>
+					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:datum</label>
+					<config><type>datetime</type><format>date</format><required>1</required></config>
+				</datum>
+				<hinweis>
+					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:hinweis</label>
+					<config><type>check</type><renderType>checkboxToggle</renderType><default>0</default></config>
+				</hinweis>
+				</el>
+			</ROOT>
+		</sDEF>
+	</sheets>
+</T3DataStructure>

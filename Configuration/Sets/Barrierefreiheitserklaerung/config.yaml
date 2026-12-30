@@ -1,0 +1,4 @@
+name: bfsgradar/barrierefreiheitserklaerung
+label: Barrierefreiheitserklärung (BFSG)
+optionalDependencies:
+  - typo3/fluid-styled-content
