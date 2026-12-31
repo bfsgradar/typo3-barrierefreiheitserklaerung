@@ -50,7 +50,7 @@ Version 1.1.0 am 31.12.2026 mit TYPO3 13.4.42 und 14.3.14 (Composer, PHP 8.3, SQ
 
 ## Welche Barrieren gehören in die Liste?
 
-Einen Teil findet der kostenlose [BFSG-Check](https://bfsgradar.de/?utm_source=github) (5 Seiten, ohne Anmeldung). Automatische Tests erkennen nicht alles, prüfen Sie zusätzlich von Hand mit Tastatur und Screenreader. Die fertige Seite von Unternehmen prüft der [Erklärungs-Prüfer](https://bfsgradar.de/tools/barrierefreiheitserklaerung-pruefen?utm_source=github) auf fehlende Angaben.
+Einen Teil findet der kostenlose [BFSG-Check](https://bfsgradar.de/?utm_source=github) (5 Seiten, ohne Anmeldung). Automatische Tests erkennen nicht alles, prüfen Sie zusätzlich von Hand mit Tastatur und Screenreader. Die fertige Seite prüft der [Erklärungs-Prüfer](https://bfsgradar.de/tools/barrierefreiheitserklaerung-pruefen?utm_source=github) auf fehlende Angaben, für Unternehmen und öffentliche Stellen (Auswahl im Formular).
 
 ## Verwandt
 
