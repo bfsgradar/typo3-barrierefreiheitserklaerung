@@ -3,12 +3,12 @@
 	<file source-language="en" target-language="de" datatype="plaintext" original="messages" product-name="barrierefreiheitserklaerung">
 		<body>
 			<trans-unit id="element" resname="element">
-				<source>Accessibility statement (BFSG)</source>
-				<target>Barrierefreiheitserklärung (BFSG)</target>
+				<source>Accessibility statement (BFSG/BITV)</source>
+				<target>Barrierefreiheitserklärung (BFSG/BITV)</target>
 			</trans-unit>
 			<trans-unit id="element_beschreibung" resname="element_beschreibung">
-				<source>Statement for businesses under section 14 BFSG (Germany) or the BaFG (Austria)</source>
-				<target>Erklärung für Unternehmen nach § 14 BFSG oder BaFG (Österreich)</target>
+				<source>For businesses (BFSG, Austria: BaFG) and public bodies in Germany (BGG/BITV or state law)</source>
+				<target>Für Unternehmen (BFSG, Österreich: BaFG) und öffentliche Stellen in Deutschland (BGG/BITV oder Landesrecht)</target>
 			</trans-unit>
 			<trans-unit id="angaben" resname="angaben">
 				<source>Statement details</source>
@@ -21,6 +21,18 @@
 			<trans-unit id="land_de" resname="land_de">
 				<source>Germany: BFSG (authority: MLBF)</source>
 				<target>Deutschland: BFSG (Behörde: MLBF)</target>
+			</trans-unit>
+			<trans-unit id="land_bund" resname="land_bund">
+				<source>Public body, federal: BGG and BITV 2.0</source>
+				<target>Öffentliche Stelle des Bundes: BGG und BITV 2.0</target>
+			</trans-unit>
+			<trans-unit id="land_oeffentlich" resname="land_oeffentlich">
+				<source>Public body of a German state or municipality: state law</source>
+				<target>Öffentliche Stelle eines Landes oder einer Kommune: Landesrecht</target>
+			</trans-unit>
+			<trans-unit id="land_h" resname="land_h">
+				<source>The fields below change with the selection.</source>
+				<target>Die Felder darunter ändern sich mit der Auswahl.</target>
 			</trans-unit>
 			<trans-unit id="land_at" resname="land_at">
 				<source>Austria: BaFG (authority: Sozialministeriumservice)</source>
@@ -35,8 +47,8 @@
 				<target>Zum Beispiel www.ihre-firma.de</target>
 			</trans-unit>
 			<trans-unit id="unternehmen" resname="unternehmen">
-				<source>Company</source>
-				<target>Unternehmen</target>
+				<source>Company or public body</source>
+				<target>Unternehmen oder öffentliche Stelle</target>
 			</trans-unit>
 			<trans-unit id="anschrift" resname="anschrift">
 				<source>Postal address</source>
@@ -89,6 +101,78 @@
 			<trans-unit id="barrieren" resname="barrieren">
 				<source>Known barriers, one per line</source>
 				<target>Bekannte Barrieren, eine pro Zeile</target>
+			</trans-unit>
+			<trans-unit id="grundlage" resname="grundlage">
+				<source>State legislation</source>
+				<target>Rechtsgrundlage des Landes</target>
+			</trans-unit>
+			<trans-unit id="grundlage_h" resname="grundlage_h">
+				<source>Name the act and the regulation of your state. Appears in brackets in the first sentence.</source>
+				<target>Gesetz und Verordnung Ihres Landes nennen. Erscheint in Klammern im ersten Satz.</target>
+			</trans-unit>
+			<trans-unit id="belastung" resname="belastung">
+				<source>Not accessible: disproportionate burden, one item per line</source>
+				<target>Nicht barrierefrei wegen unverhältnismäßiger Belastung, eine Angabe pro Zeile</target>
+			</trans-unit>
+			<trans-unit id="belastung_h" resname="belastung_h">
+				<source>Only after a documented assessment, and only for as long as the exemption applies.</source>
+				<target>Nur nach dokumentierter Abwägung und nur, solange die Ausnahme gilt.</target>
+			</trans-unit>
+			<trans-unit id="ausserhalb" resname="ausserhalb">
+				<source>Not accessible: outside the scope of the legislation, one item per line</source>
+				<target>Nicht barrierefrei, aber außerhalb des Anwendungsbereichs, eine Angabe pro Zeile</target>
+			</trans-unit>
+			<trans-unit id="ausserhalb_h" resname="ausserhalb_h">
+				<source>For “partially” or “not met”, at least one of the three lists must be filled in. Otherwise no statement appears on the website.</source>
+				<target>Bei „teilweise“ und „nicht vereinbar“ muss mindestens eine der drei Listen gefüllt sein. Sonst erscheint keine Erklärung auf der Website.</target>
+			</trans-unit>
+			<trans-unit id="alternativen" resname="alternativen">
+				<source>Accessible alternatives (optional)</source>
+				<target>Barrierefreie Alternativen (optional)</target>
+			</trans-unit>
+			<trans-unit id="bewertung" resname="bewertung">
+				<source>Assessment carried out by</source>
+				<target>Bewertung durch</target>
+			</trans-unit>
+			<trans-unit id="bewertung_selbst" resname="bewertung_selbst">
+				<source>the public body itself</source>
+				<target>die öffentliche Stelle selbst</target>
+			</trans-unit>
+			<trans-unit id="bewertung_dritte" resname="bewertung_dritte">
+				<source>a third party</source>
+				<target>Dritte</target>
+			</trans-unit>
+			<trans-unit id="methode" resname="methode">
+				<source>Assessment method</source>
+				<target>Methode der Bewertung</target>
+			</trans-unit>
+			<trans-unit id="methode_h" resname="methode_h">
+				<source>What was tested, when and how, for example the test procedure, pages and tools. An automated test alone does not cover all requirements.</source>
+				<target>Was wann und wie geprüft wurde, zum Beispiel Prüfverfahren, Seiten und Werkzeuge. Ein automatischer Test allein deckt nicht alle Anforderungen ab.</target>
+			</trans-unit>
+			<trans-unit id="geprueft" resname="geprueft">
+				<source>Last reviewed on (optional)</source>
+				<target>Zuletzt überprüft am (optional)</target>
+			</trans-unit>
+			<trans-unit id="geprueft_h" resname="geprueft_h">
+				<source>Update the statement every year and after every significant change to the website (section 7 (6) BITV 2.0; check your state law).</source>
+				<target>Die Erklärung ist jährlich und bei jeder wesentlichen Änderung der Website zu aktualisieren (§ 7 Abs. 6 BITV 2.0, für Länder und Kommunen Landesrecht prüfen).</target>
+			</trans-unit>
+			<trans-unit id="durchsetzung" resname="durchsetzung">
+				<source>Enforcement procedure and responsible body of your state</source>
+				<target>Durchsetzungsverfahren und zuständige Stelle Ihres Landes</target>
+			</trans-unit>
+			<trans-unit id="durchsetzung_h" resname="durchsetzung_h">
+				<source>Describe what people can do if your reply does not help, with the name, address and email of the body.</source>
+				<target>Beschreiben, was möglich ist, wenn Ihre Antwort nicht hilft, mit Name, Anschrift und E-Mail der Stelle.</target>
+			</trans-unit>
+			<trans-unit id="durchsetzung_url" resname="durchsetzung_url">
+				<source>Link to the enforcement procedure</source>
+				<target>Link zum Durchsetzungsverfahren</target>
+			</trans-unit>
+			<trans-unit id="durchsetzung_url_h" resname="durchsetzung_url_h">
+				<source>Full address starting with https://</source>
+				<target>Vollständige Adresse mit https://</target>
 			</trans-unit>
 			<trans-unit id="barrieren_h" resname="barrieren_h">
 				<source>Describe them so that visitors understand them, ideally with a date for the fix. A free automated check at bfsgradar.de finds some of them.</source>

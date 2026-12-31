@@ -1,6 +1,6 @@
 {
     "name": "bfsgradar/typo3-barrierefreiheitserklaerung",
-    "description": "Barrierefreiheitserklärung nach § 14 BFSG für TYPO3: Inhaltselement mit den Angaben nach Anlage 3 BFSG (auch BaFG, Österreich) und Footer-Link. German accessibility statement for businesses (European Accessibility Act).",
+    "description": "Barrierefreiheitserklärung nach § 14 BFSG für TYPO3: Inhaltselement mit den Angaben nach Anlage 3 BFSG (auch BaFG, Österreich) und Footer-Link. Auch für öffentliche Stellen nach BGG, BITV 2.0 oder Landesrecht. German accessibility statement for businesses and public bodies.",
     "type": "typo3-cms-extension",
     "license": "GPL-2.0-or-later",
     "keywords": [
@@ -9,6 +9,8 @@
         "barrierefreiheit",
         "bfsg",
         "bafg",
+        "bitv",
+        "öffentliche stellen",
         "accessibility statement",
         "european accessibility act",
         "wcag"

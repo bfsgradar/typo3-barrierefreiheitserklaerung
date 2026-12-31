@@ -6,8 +6,10 @@
 				<type>array</type>
 				<el>
 				<land>
+					<onChange>reload</onChange>
 					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:land</label>
-					<config><type>select</type><renderType>selectSingle</renderType><default>de</default><items type="array"><numIndex index="0" type="array"><label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:land_de</label><value>de</value></numIndex><numIndex index="1" type="array"><label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:land_at</label><value>at</value></numIndex></items></config>
+					<description>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:land_h</description>
+					<config><type>select</type><renderType>selectSingle</renderType><default>de</default><items type="array"><numIndex index="0" type="array"><label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:land_de</label><value>de</value></numIndex><numIndex index="1" type="array"><label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:land_at</label><value>at</value></numIndex><numIndex index="2" type="array"><label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:land_bund</label><value>bund</value></numIndex><numIndex index="3" type="array"><label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:land_oeffentlich</label><value>oeffentlich</value></numIndex></items></config>
 				</land>
 				<website>
 					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:website</label>
@@ -31,15 +33,23 @@
 					<config><type>input</type><size>50</size><max>255</max><eval>trim</eval></config>
 				</telefon>
 				<leistung>
+					<displayCond>FIELD:land:IN:de,at</displayCond>
 					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:leistung</label>
 					<description>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:leistung_h</description>
 					<config><type>text</type><cols>50</cols><rows>5</rows><required>1</required></config>
 				</leistung>
 				<umsetzung>
+					<displayCond>FIELD:land:IN:de,at</displayCond>
 					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:umsetzung</label>
 					<description>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:umsetzung_h</description>
 					<config><type>text</type><cols>50</cols><rows>5</rows></config>
 				</umsetzung>
+				<grundlage>
+					<displayCond>FIELD:land:IN:oeffentlich</displayCond>
+					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:grundlage</label>
+					<description>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:grundlage_h</description>
+					<config><type>input</type><size>50</size><max>255</max><eval>trim</eval><required>1</required></config>
+				</grundlage>
 				<stand>
 					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:stand</label>
 					<description>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:stand_h</description>
@@ -50,10 +60,56 @@
 					<description>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:barrieren_h</description>
 					<config><type>text</type><cols>50</cols><rows>5</rows></config>
 				</barrieren>
+				<belastung>
+					<displayCond>FIELD:land:IN:bund,oeffentlich</displayCond>
+					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:belastung</label>
+					<description>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:belastung_h</description>
+					<config><type>text</type><cols>50</cols><rows>5</rows></config>
+				</belastung>
+				<ausserhalb>
+					<displayCond>FIELD:land:IN:bund,oeffentlich</displayCond>
+					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:ausserhalb</label>
+					<description>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:ausserhalb_h</description>
+					<config><type>text</type><cols>50</cols><rows>5</rows></config>
+				</ausserhalb>
+				<alternativen>
+					<displayCond>FIELD:land:IN:bund,oeffentlich</displayCond>
+					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:alternativen</label>
+					<config><type>text</type><cols>50</cols><rows>5</rows></config>
+				</alternativen>
+				<bewertung>
+					<displayCond>FIELD:land:IN:bund,oeffentlich</displayCond>
+					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:bewertung</label>
+					<config><type>select</type><renderType>selectSingle</renderType><default>selbst</default><items type="array"><numIndex index="0" type="array"><label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:bewertung_selbst</label><value>selbst</value></numIndex><numIndex index="1" type="array"><label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:bewertung_dritte</label><value>dritte</value></numIndex></items></config>
+				</bewertung>
+				<methode>
+					<displayCond>FIELD:land:IN:bund,oeffentlich</displayCond>
+					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:methode</label>
+					<description>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:methode_h</description>
+					<config><type>text</type><cols>50</cols><rows>5</rows><required>1</required></config>
+				</methode>
+				<durchsetzung>
+					<displayCond>FIELD:land:IN:oeffentlich</displayCond>
+					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:durchsetzung</label>
+					<description>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:durchsetzung_h</description>
+					<config><type>text</type><cols>50</cols><rows>5</rows><required>1</required></config>
+				</durchsetzung>
+				<durchsetzung_url>
+					<displayCond>FIELD:land:IN:oeffentlich</displayCond>
+					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:durchsetzung_url</label>
+					<description>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:durchsetzung_url_h</description>
+					<config><type>input</type><size>50</size><max>255</max><eval>trim</eval><required>1</required></config>
+				</durchsetzung_url>
 				<datum>
 					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:datum</label>
 					<config><type>datetime</type><format>date</format><required>1</required></config>
 				</datum>
+				<geprueft>
+					<displayCond>FIELD:land:IN:bund,oeffentlich</displayCond>
+					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:geprueft</label>
+					<description>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:geprueft_h</description>
+					<config><type>datetime</type><format>date</format></config>
+				</geprueft>
 				<hinweis>
 					<label>LLL:EXT:barrierefreiheitserklaerung/Resources/Private/Language/locallang_be.xlf:hinweis</label>
 					<config><type>check</type><renderType>checkboxToggle</renderType><default>0</default></config>

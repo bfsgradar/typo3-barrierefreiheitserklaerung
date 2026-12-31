@@ -3,10 +3,10 @@
 	<file source-language="en" datatype="plaintext" original="messages" product-name="barrierefreiheitserklaerung">
 		<body>
 			<trans-unit id="element" resname="element">
-				<source>Accessibility statement (BFSG)</source>
+				<source>Accessibility statement (BFSG/BITV)</source>
 			</trans-unit>
 			<trans-unit id="element_beschreibung" resname="element_beschreibung">
-				<source>Statement for businesses under section 14 BFSG (Germany) or the BaFG (Austria)</source>
+				<source>For businesses (BFSG, Austria: BaFG) and public bodies in Germany (BGG/BITV or state law)</source>
 			</trans-unit>
 			<trans-unit id="angaben" resname="angaben">
 				<source>Statement details</source>
@@ -16,6 +16,15 @@
 			</trans-unit>
 			<trans-unit id="land_de" resname="land_de">
 				<source>Germany: BFSG (authority: MLBF)</source>
+			</trans-unit>
+			<trans-unit id="land_bund" resname="land_bund">
+				<source>Public body, federal: BGG and BITV 2.0</source>
+			</trans-unit>
+			<trans-unit id="land_oeffentlich" resname="land_oeffentlich">
+				<source>Public body of a German state or municipality: state law</source>
+			</trans-unit>
+			<trans-unit id="land_h" resname="land_h">
+				<source>The fields below change with the selection.</source>
 			</trans-unit>
 			<trans-unit id="land_at" resname="land_at">
 				<source>Austria: BaFG (authority: Sozialministeriumservice)</source>
@@ -27,7 +36,7 @@
 				<source>For example www.example.org</source>
 			</trans-unit>
 			<trans-unit id="unternehmen" resname="unternehmen">
-				<source>Company</source>
+				<source>Company or public body</source>
 			</trans-unit>
 			<trans-unit id="anschrift" resname="anschrift">
 				<source>Postal address</source>
@@ -67,6 +76,60 @@
 			</trans-unit>
 			<trans-unit id="barrieren" resname="barrieren">
 				<source>Known barriers, one per line</source>
+			</trans-unit>
+			<trans-unit id="grundlage" resname="grundlage">
+				<source>State legislation</source>
+			</trans-unit>
+			<trans-unit id="grundlage_h" resname="grundlage_h">
+				<source>Name the act and the regulation of your state. Appears in brackets in the first sentence.</source>
+			</trans-unit>
+			<trans-unit id="belastung" resname="belastung">
+				<source>Not accessible: disproportionate burden, one item per line</source>
+			</trans-unit>
+			<trans-unit id="belastung_h" resname="belastung_h">
+				<source>Only after a documented assessment, and only for as long as the exemption applies.</source>
+			</trans-unit>
+			<trans-unit id="ausserhalb" resname="ausserhalb">
+				<source>Not accessible: outside the scope of the legislation, one item per line</source>
+			</trans-unit>
+			<trans-unit id="ausserhalb_h" resname="ausserhalb_h">
+				<source>For “partially” or “not met”, at least one of the three lists must be filled in. Otherwise no statement appears on the website.</source>
+			</trans-unit>
+			<trans-unit id="alternativen" resname="alternativen">
+				<source>Accessible alternatives (optional)</source>
+			</trans-unit>
+			<trans-unit id="bewertung" resname="bewertung">
+				<source>Assessment carried out by</source>
+			</trans-unit>
+			<trans-unit id="bewertung_selbst" resname="bewertung_selbst">
+				<source>the public body itself</source>
+			</trans-unit>
+			<trans-unit id="bewertung_dritte" resname="bewertung_dritte">
+				<source>a third party</source>
+			</trans-unit>
+			<trans-unit id="methode" resname="methode">
+				<source>Assessment method</source>
+			</trans-unit>
+			<trans-unit id="methode_h" resname="methode_h">
+				<source>What was tested, when and how, for example the test procedure, pages and tools. An automated test alone does not cover all requirements.</source>
+			</trans-unit>
+			<trans-unit id="geprueft" resname="geprueft">
+				<source>Last reviewed on (optional)</source>
+			</trans-unit>
+			<trans-unit id="geprueft_h" resname="geprueft_h">
+				<source>Update the statement every year and after every significant change to the website (section 7 (6) BITV 2.0; check your state law).</source>
+			</trans-unit>
+			<trans-unit id="durchsetzung" resname="durchsetzung">
+				<source>Enforcement procedure and responsible body of your state</source>
+			</trans-unit>
+			<trans-unit id="durchsetzung_h" resname="durchsetzung_h">
+				<source>Describe what people can do if your reply does not help, with the name, address and email of the body.</source>
+			</trans-unit>
+			<trans-unit id="durchsetzung_url" resname="durchsetzung_url">
+				<source>Link to the enforcement procedure</source>
+			</trans-unit>
+			<trans-unit id="durchsetzung_url_h" resname="durchsetzung_url_h">
+				<source>Full address starting with https://</source>
 			</trans-unit>
 			<trans-unit id="barrieren_h" resname="barrieren_h">
 				<source>Describe them so that visitors understand them, ideally with a date for the fix. A free automated check at bfsgradar.de finds some of them.</source>

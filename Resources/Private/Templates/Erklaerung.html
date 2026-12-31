@@ -5,6 +5,37 @@
 <f:if condition="{erklaerung}">
 <f:asset.css identifier="barrierefreiheitserklaerung" href="EXT:barrierefreiheitserklaerung/Resources/Public/erklaerung.css" />
 <div class="barrierefreiheitserklaerung">
+	<f:if condition="{erklaerung.oeffentlich}">
+	<f:then>
+	<f:variable name="datumsformat"><f:translate key="{l}datum_format" /></f:variable>
+	<p><f:if condition="{erklaerung.land} == 'bund'"><f:then><f:variable name="grundlage"><f:translate key="{l}oe_grundlage_bund" /></f:variable></f:then><f:else><f:variable name="grundlage" value="{erklaerung.grundlage}" /></f:else></f:if><f:translate key="{l}oe_ziel" arguments="{0: erklaerung.unternehmen, 1: grundlage, 2: erklaerung.website}" /></p>
+	<h{stufe}><f:translate key="{l}oe_stand" /></h{stufe}>
+	<p><f:translate key="{l}oe_stand_{erklaerung.stand}" /></p>
+	<f:if condition="{erklaerung.luecken}">
+	<h{stufe}><f:translate key="{l}barrieren" /></h{stufe}>
+	<p><f:translate key="{l}oe_gruende" /></p>
+	<f:for each="{barrieren: erklaerung.barrieren, belastung: erklaerung.belastung, ausserhalb: erklaerung.ausserhalb}" as="eintraege" key="grund"><f:if condition="{eintraege}">
+	<h{unterstufe}><f:translate key="{l}oe_{grund}" /></h{unterstufe}>
+	<ul><f:for each="{eintraege}" as="eintrag"><li>{eintrag}</li></f:for></ul>
+	</f:if></f:for>
+	<f:if condition="{erklaerung.alternativen}">
+	<h{unterstufe}><f:translate key="{l}oe_alternativen" /></h{unterstufe}>
+	<p><f:format.nl2br>{erklaerung.alternativen}</f:format.nl2br></p>
+	</f:if>
+	</f:if>
+	<h{stufe}><f:translate key="{l}oe_erstellung" /></h{stufe}>
+	<p><f:variable name="tag"><f:format.date format="{datumsformat}">@{erklaerung.datum}</f:format.date></f:variable><f:translate key="{l}oe_erstellt" arguments="{0: tag}" /> <f:translate key="{l}oe_bewertung_{erklaerung.bewertung}" /><f:if condition="{erklaerung.geprueft}"> <f:variable name="tag"><f:format.date format="{datumsformat}">@{erklaerung.geprueft}</f:format.date></f:variable><f:translate key="{l}oe_geprueft" arguments="{0: tag}" /></f:if></p>
+	<p><f:format.nl2br>{erklaerung.methode}</f:format.nl2br></p>
+	<h{stufe}><f:translate key="{l}oe_kontakt" /></h{stufe}>
+	<p><f:translate key="{l}oe_kontakt_text" /></p>
+	<p>{erklaerung.unternehmen}<br />{erklaerung.anschrift}<br /><f:translate key="{l}email" />: <a href="mailto:{erklaerung.email}">{erklaerung.email}</a><f:if condition="{erklaerung.telefon}"><br /><f:translate key="{l}telefon" />: {erklaerung.telefon}</f:if></p>
+	<f:if condition="{erklaerung.land} == 'bund'"><p><f:translate key="{l}oe_frist" /></p></f:if>
+	<h{stufe}><f:translate key="{l}oe_durchsetzung" /></h{stufe}>
+	<f:if condition="{erklaerung.land} == 'bund'"><f:then><p><f:translate key="{l}oe_durchsetzung_bund" /></p>
+	<p><f:translate key="{l}oe_stelle_bund" /></p></f:then><f:else><p><f:format.nl2br>{erklaerung.durchsetzung}</f:format.nl2br></p></f:else></f:if>
+	<p><a href="{erklaerung.durchsetzungUrl}"><f:translate key="{l}oe_link" /></a></p>
+	</f:then>
+	<f:else>
 	<p><f:translate key="{l}geltung" arguments="{0: erklaerung.website, 1: erklaerung.unternehmen}" /> <f:translate key="{l}recht_{erklaerung.land}" /></p>
 	<h{stufe}><f:translate key="{l}leistung" /></h{stufe}>
 	<p><f:format.nl2br>{erklaerung.leistung}</f:format.nl2br></p>
@@ -22,7 +53,9 @@
 	<h{stufe}><f:translate key="{l}behoerde" /></h{stufe}>
 	<p><f:translate key="{l}behoerde_{erklaerung.land}" /></p>
 	<f:if condition="{erklaerung.datum}"><p><f:translate key="{l}datum" />: <f:format.date format="{f:translate(key: '{l}datum_format')}">@{erklaerung.datum}</f:format.date></p></f:if>
-	<f:if condition="{erklaerung.hinweis}"><p><a href="https://bfsgradar.de/tools/barrierefreiheitserklaerung-generator"><f:translate key="{l}hinweis" /></a></p></f:if>
+	</f:else>
+	</f:if>
+	<f:if condition="{erklaerung.hinweis}"><p><a href="https://bfsgradar.de/tools/barrierefreiheitserklaerung-generator{f:if(condition: erklaerung.oeffentlich, then: '#typo3')}"><f:translate key="{l}hinweis" /></a></p></f:if>
 </div>
 </f:if>
 </f:section>

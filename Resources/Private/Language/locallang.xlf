@@ -68,6 +68,75 @@
 			<trans-unit id="hinweis" resname="hinweis">
 				<source>Based on the free template by BFSG-Radar</source>
 			</trans-unit>
+			<trans-unit id="oe_ziel" resname="oe_ziel">
+				<source>%1$s is committed to making its website accessible in accordance with the applicable legislation (%2$s). This accessibility statement applies to the website %3$s.</source>
+			</trans-unit>
+			<trans-unit id="oe_grundlage_bund" resname="oe_grundlage_bund">
+				<source>section 12a of the German Act on Equal Opportunities for Persons with Disabilities (BGG) and BITV 2.0</source>
+			</trans-unit>
+			<trans-unit id="oe_stand" resname="oe_stand">
+				<source>Compliance status</source>
+			</trans-unit>
+			<trans-unit id="oe_stand_voll" resname="oe_stand_voll">
+				<source>This website is fully compliant with this legislation.</source>
+			</trans-unit>
+			<trans-unit id="oe_stand_teil" resname="oe_stand_teil">
+				<source>This website is partially compliant with this legislation, due to the non-compliances and exemptions listed below.</source>
+			</trans-unit>
+			<trans-unit id="oe_stand_nicht" resname="oe_stand_nicht">
+				<source>This website is not compliant with this legislation. The non-compliances and exemptions are listed below.</source>
+			</trans-unit>
+			<trans-unit id="oe_gruende" resname="oe_gruende">
+				<source>The content listed below is not accessible for the following reasons:</source>
+			</trans-unit>
+			<trans-unit id="oe_barrieren" resname="oe_barrieren">
+				<source>Non-compliance with the legislation</source>
+			</trans-unit>
+			<trans-unit id="oe_belastung" resname="oe_belastung">
+				<source>Disproportionate burden</source>
+			</trans-unit>
+			<trans-unit id="oe_ausserhalb" resname="oe_ausserhalb">
+				<source>Content not within the scope of the applicable legislation</source>
+			</trans-unit>
+			<trans-unit id="oe_alternativen" resname="oe_alternativen">
+				<source>Accessible alternatives</source>
+			</trans-unit>
+			<trans-unit id="oe_erstellung" resname="oe_erstellung">
+				<source>Preparation of this accessibility statement</source>
+			</trans-unit>
+			<trans-unit id="oe_erstellt" resname="oe_erstellt">
+				<source>This statement was prepared on %s.</source>
+			</trans-unit>
+			<trans-unit id="oe_geprueft" resname="oe_geprueft">
+				<source>The statement was last reviewed on %s.</source>
+			</trans-unit>
+			<trans-unit id="oe_bewertung_selbst" resname="oe_bewertung_selbst">
+				<source>It is based on a self-assessment by the public body.</source>
+			</trans-unit>
+			<trans-unit id="oe_bewertung_dritte" resname="oe_bewertung_dritte">
+				<source>It is based on an assessment carried out by a third party.</source>
+			</trans-unit>
+			<trans-unit id="oe_kontakt" resname="oe_kontakt">
+				<source>Feedback and contact information</source>
+			</trans-unit>
+			<trans-unit id="oe_kontakt_text" resname="oe_kontakt_text">
+				<source>You can report barriers to us and request information about content that is not accessible:</source>
+			</trans-unit>
+			<trans-unit id="oe_frist" resname="oe_frist">
+				<source>We reply within one month at the latest.</source>
+			</trans-unit>
+			<trans-unit id="oe_durchsetzung" resname="oe_durchsetzung">
+				<source>Enforcement procedure</source>
+			</trans-unit>
+			<trans-unit id="oe_durchsetzung_bund" resname="oe_durchsetzung_bund">
+				<source>If our reply does not resolve the matter, you can apply for conciliation proceedings with the conciliation body under section 16 BGG. It works towards an amicable settlement of disputes with federal public bodies, is independent and free of charge. You can apply in text form.</source>
+			</trans-unit>
+			<trans-unit id="oe_stelle_bund" resname="oe_stelle_bund">
+				<source>Schlichtungsstelle nach dem Behindertengleichstellungsgesetz, Mauerstraße 53, 10117 Berlin, Germany, phone +49 30 18 527-2805, info@schlichtungsstelle-bgg.de</source>
+			</trans-unit>
+			<trans-unit id="oe_link" resname="oe_link">
+				<source>Website of the responsible body</source>
+			</trans-unit>
 		</body>
 	</file>
 </xliff>
