@@ -54,6 +54,7 @@ Einen Teil findet der kostenlose [BFSG-Check](https://bfsgradar.de/?utm_source=g
 
 ## Verwandt
 
+- [Bilder ohne Alternativtext](https://github.com/bfsgradar/typo3-alternativtexte): Dashboard-Widget für TYPO3
 - [Widerrufsbutton für TYPO3](https://github.com/bfsgradar/typo3-widerrufsbutton) (§ 356a BGB)
 - [Kündigungsbutton für TYPO3](https://github.com/bfsgradar/typo3-kuendigungsbutton) (§ 312k BGB)
 - Mehrere Kunden-Websites? Der kostenlose [Referenz-Check](https://bfsgradar.de/agenturen/referenz-check?utm_source=github) prüft bis zu 10 auf einmal.
